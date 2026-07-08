@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0173/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0173/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0173_001-T.yaml, hash: 'sha256:aff0e3391beebd57ba436fd8ded0cb0041e6bcb76f8d5e984d9b781652d567df'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0173_001-T.markers.yaml, hash: 'sha256:2708dc61d80b1a63f8d6dedfe9197eebee6f4c9466c7657b1e8e23c5e658d7d1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1781
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0173_T_001-0037c09.h.1
+    span:
+    - body
+    - 0
+    - 1781
+  label: 五部肝心記
+  type: section
+  level: 2
+metadata:
+  title: 五部肝心記
+  identifiers:
+    krp: KR6t0173
+    canon: T
+    vol: '78'
+    'no': '2467'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0173.xml
+  edition:
+    short: T
+hash: sha256:b5be478d8e7e9452b95fca77f32dc016f7ff120af6c7296c91057b144837068f
